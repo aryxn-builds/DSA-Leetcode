@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0200-number-of-islands) |
@@ -693,4 +696,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
