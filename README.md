@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0684-redundant-connection](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0684-redundant-connection](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0621-task-scheduler) |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1046-last-stone-weight) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -572,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -579,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Design
 |  |
@@ -704,4 +709,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0127-word-ladder) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
