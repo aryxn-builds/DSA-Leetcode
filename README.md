@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/3983-subsequence-after-one-replacement) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1768-merge-strings-alternately](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2013-detect-squares](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2013-detect-squares) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
