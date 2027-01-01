@@ -408,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0778-swim-in-rising-water](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0778-swim-in-rising-water) |
 | [1201-ugly-number-iii](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/1201-ugly-number-iii) |
@@ -840,4 +841,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0518-coin-change-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aryxn-builds/DSA-Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
